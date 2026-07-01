@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR6v0291/I/v1
+canonical_location: https://kanripo.org/bkk/KR6v0291/I/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 董洪達四十人等造像記
+  identifiers:
+    krp: KR6v0291
+    cbeta: I01n0090
+    cbeta_old_id: I01n0090
+    authorityid: CA0008225
+    json_key: I0090
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0090.xml
+    old_id: I01n0090
+  edition:
+    short: I
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0291_000-I.yaml, hash: 'sha256:93f6e714b4b3819fbe219a1feb48bb78766b4b9e09b72703b277cf1376439b8c'}
+  - {seq: 1, filename: KR6v0291_001-I.yaml, hash: 'sha256:d228947b218033d2d2b6de6be824e26b23e108d54a58c4e910269c15c07eacf7'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0291_000-I.markers.yaml, hash: 'sha256:3544578a8a17683c249f46bf4e6d7a42d186f5bc5511bbbaffd61ccd934bced6'}
+  - {seq: 1, role: markers, filename: assets/KR6v0291_001-I.markers.yaml, hash: 'sha256:df3bb2e7758ce3ee1022c564cfab241aefe7b18d0aa675c542c3da2edc0465ca'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0291_I_001-juan-start
+    span:
+    - body
+    - 0
+    - 732
+  label: 董洪達四十人等造像記
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0291_I_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 之一　碑陽
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0291_I_001-mulu-2
+    span:
+    - body
+    - 111
+    - 111
+  label: 之二　碑陰
+  type: mulu
+  level: 1
+hash: sha256:18dc8f823aeee7d8976f12bdb5e0cb6421c18741029213d1b154f62ea09fab05
