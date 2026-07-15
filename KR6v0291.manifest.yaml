@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0291/v1
 canonical_location: https://kanripo.org/bkk/KR6v0291/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 董洪達四十人等造像記
   identifiers:
@@ -25,10 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0291_000.yaml, hash: 'sha256:93f6e714b4b3819fbe219a1feb48bb78766b4b9e09b72703b277cf1376439b8c'}
-  - {seq: 1, filename: KR6v0291_001.yaml, hash: 'sha256:d228947b218033d2d2b6de6be824e26b23e108d54a58c4e910269c15c07eacf7'}
+  - {seq: 1, filename: KR6v0291_001.yaml, hash: 'sha256:1cef1b795f4dec5d098b18cd0651f1c3fdff5d3aec7e1a53af9e531f16ec0bd0'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6v0291_000.markers.yaml, hash: 'sha256:1a17f42bc97700a72a18173777b0f09a66108acffd175b49de2614ae5aecf276'}
-  - {seq: 1, role: markers, filename: assets/KR6v0291_001.markers.yaml, hash: 'sha256:d6b5c1dd64f6fd7f84853d4f752b49c476d5477597e36b7f12fc6e4741ef5afe'}
+  - {seq: 1, role: markers, filename: assets/KR6v0291_001.markers.yaml, hash: 'sha256:4d29d1ba730c22f357f68cdb9817792a006fc5321589b636a4dc431e38993b2c'}
 table_of_contents:
 - ref:
     seq: 1
@@ -60,4 +60,7 @@ table_of_contents:
   label: 之二　碑陰
   type: mulu
   level: 1
-hash: sha256:4c82a07318a34a3c71f2df9aa82d5bc53be75ae1dae15ef247bdb8482988adec
+hash: sha256:a14bdadeb75f89a37b7f93daac3d3c97d7b7d51bdcc920a1943db83ea0b932ec
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
